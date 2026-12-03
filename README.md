@@ -21,11 +21,11 @@ $$\frac{\partial P_a}{\partial t} = -\nabla \cdot \left[ \mathbf{v}_a(x, y) P_a 
 
 where:
 - $P_a(x, y, t)$: 2D probability density distribution of sector $a$.
-- $\mathbf{v}_a(x, y) = (v_{ax}(x, y), v_{ay}(x, y))$: Spatially dependent 2D drift velocity vector field.
+- $\boldsymbol{v}_a(x, y) = (v_{ax}(x, y), v_{ay}(x, y))$: Spatially dependent 2D drift velocity vector field.
 - $D_a$: Constant isotropic diffusion coefficient for sector $a$.
-- $\mathbf{J}_a(x, y, t) = (J_{ax}(x, y, t), J_{ay}(x, y, t))$: Local physical probability current density vector, defined as:
+- $\boldsymbol{J}_a(x, y, t) = (J_{ax}(x, y, t), J_{ay}(x, y, t))$: Local physical probability current density vector, defined as:
 
-  $$\mathbf{J}_a(x, y, t) = \mathbf{v}_a(x, y) P_a(x, y, t) - D_a \nabla P_a(x, y, t)$$
+  $$\boldsymbol{J}_a(x, y, t) = \boldsymbol{v}_a(x, y) P_a(x, y, t) - D_a \nabla P_a(x, y, t)$$
 
 - $I_a(x, y, t)$: Non-local gauge coupling source term containing 2D spatial domain integrals ($\Gamma$) and time-memory accumulators ($\Theta$) up to quadratic order $\mathcal{O}(g^2)$.
 - $g$: Global non-Abelian $SU(2)$ gauge coupling constant. Setting $g = 0.0$ recovers uncoupled 2D Fokker–Planck evolution.
