@@ -21,13 +21,14 @@ $$\frac{\partial P_a}{\partial t} = -\nabla \cdot \left[ \mathbf{v}_a(x, y) P_a 
 
 where:
 - $P_a(x, y, t)$: 2D probability density distribution of sector $a$.
-- $\mathbf{v}_a(x, y) = \big(v_{a,x}(x, y),\, v_{a,y}(x, y)\big)$: Spatially dependent 2D drift velocity vector field.
+- $\mathbf{v}_a(x, y) = (v_{ax}(x, y), v_{ay}(x, y))$: Spatially dependent 2D drift velocity vector field.
 - $D_a$: Constant isotropic diffusion coefficient for sector $a$.
-- $$\mathbf{J}_a(x, y, t) = \big(J_{a,x}(x, y, t),\, J_{a,y}(x, y, t)\big)$$: Local physical probability current density vector, defined as:
-  $$\mathbf{J}_a(x, y, t) = \mathbf{v}_a(x, y) P_a(x, y, t) - D_a \nabla P_a(x, y, t)$$
-- $$I_a(x, y, t)$$: Non-local gauge coupling source term containing 2D spatial domain integrals ($\Gamma$) and time-memory accumulators ($\Theta$) up to quadratic order $\mathcal{O}(g^2)$.
-- $g$: Global non-Abelian $SU(2)$ gauge coupling constant. Setting $g = 0.0$ recovers uncoupled 2D Fokker–Planck evolution.
+- $\mathbf{J}_a(x, y, t) = (J_{ax}(x, y, t), J_{ay}(x, y, t))$: Local physical probability current density vector, defined as:
 
+  $$\mathbf{J}_a(x, y, t) = \mathbf{v}_a(x, y) P_a(x, y, t) - D_a \nabla P_a(x, y, t)$$
+
+- $I_a(x, y, t)$: Non-local gauge coupling source term containing 2D spatial domain integrals ($\Gamma$) and time-memory accumulators ($\Theta$) up to quadratic order $\mathcal{O}(g^2)$.
+- $g$: Global non-Abelian $SU(2)$ gauge coupling constant. Setting $g = 0.0$ recovers uncoupled 2D Fokker–Planck evolution.
 ---
 
 ## 3. Execution & Usage
