@@ -20,15 +20,15 @@ The code solves a coupled triplet of non-linear 2D Fokker–Planck equations for
 $$\frac{\partial P_a}{\partial t} = -\nabla \cdot \left[ \mathbf{v}_a(x, y) P_a \right] + D_a \nabla^2 P_a + I_a[P, \mathbf{J}, g]$$
 
 where:
-- $P_a(x, y, t)$: 2D probability density distribution of sector $a$.
-- $\boldsymbol{v}_a(x, y) = (v_{ax}(x, y), v_{ay}(x, y))$: Spatially dependent 2D drift velocity vector field.
-- $D_a$: Constant isotropic diffusion coefficient for sector $a$.
-- $\boldsymbol{J}_a(x, y, t) = (J_{ax}(x, y, t), J_{ay}(x, y, t))$: Local physical probability current density vector, defined as:
+- $`P_a(x, y, t)`$: 2D probability density distribution of sector $`a`$.
+- $`\vec{v}_a(x, y) = (v_{ax}(x, y), v_{ay}(x, y))`$: Spatially dependent 2D drift velocity vector field.
+- $`D_a`$: Constant isotropic diffusion coefficient for sector $`a`$.
+- $`\vec{J}_a(x, y, t) = (J_{ax}(x, y, t), J_{ay}(x, y, t))`$: Local physical probability current density vector, defined as:
 
-  $$\boldsymbol{J}_a(x, y, t) = \boldsymbol{v}_a(x, y) P_a(x, y, t) - D_a \nabla P_a(x, y, t)$$
+  $$\vec{J}_a(x, y, t) = \vec{v}_a(x, y) P_a(x, y, t) - D_a \nabla P_a(x, y, t)$$
 
-- $I_a(x, y, t)$: Non-local gauge coupling source term containing 2D spatial domain integrals ($\Gamma$) and time-memory accumulators ($\Theta$) up to quadratic order $\mathcal{O}(g^2)$.
-- $g$: Global non-Abelian $SU(2)$ gauge coupling constant. Setting $g = 0.0$ recovers uncoupled 2D Fokker–Planck evolution.
+- $`I_a(x, y, t)`$: Non-local gauge coupling source term containing 2D spatial domain integrals ($`\Gamma`$) and time-memory accumulators ($`\Theta`$) up to quadratic order $`\mathcal{O}(g^2)`$.
+- $`g`$: Global non-Abelian $`SU(2)`$ gauge coupling constant. Setting $`g = 0.0`$ recovers uncoupled 2D Fokker–Planck evolution.
 ---
 
 ## 3. Execution & Usage
