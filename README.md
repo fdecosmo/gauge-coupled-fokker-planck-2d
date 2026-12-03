@@ -8,8 +8,8 @@
 ## 1. Repository Files
 
 - `fokker_planck_coupled_solver_2D.py`: Core 2D numerical solver engine implementing the coupled Fokker–Planck system using an inverted operator-splitting scheme and a 2D MPDATA advective transport algorithm with cross-derivative corrections.
-- `fokker_planck_coupled_plot_2D.py`: Post-processing visualization script to display static initial/final marginal probability density profiles ($P_x(x)$, $P_y(y)$) and 2D iso-density contours in the $(x, y)$ plane.
-- `fokker_planck_coupled_animated_plot_2D.py`: Interactive visualization script generating real-time animations of the temporal evolution of the marginals and 2D iso-density contours for all coupled probability sectors.
+- `fokker_planck_coupled_plot.py`: Post-processing visualization script to display static initial/final marginal probability density profiles ($P_x(x)$, $P_y(y)$) and 2D iso-density contours in the $(x, y)$ plane.
+- `fokker_planck_coupled_animated_plot.py`: Interactive visualization script generating real-time animations of the temporal evolution of the marginals and 2D iso-density contours for all coupled probability sectors.
 
 ---
 
