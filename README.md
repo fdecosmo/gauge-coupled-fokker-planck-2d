@@ -66,7 +66,7 @@ All physical, numerical, and initial parameters are defined inside the `run_simu
 ### c) 2D Drift Vector Fields $\mathbf{v}_a(x, y)$
 
 Arbitrary spatially dependent 2D vector functions returning $(v_{a,x}, v_{a,y})$ per sector.
-Examples (Examples — Linear 2D Ornstein–Uhlenbeck drift $\mathbf{v}_a(x, y) = (\alpha_{a,x} x, \alpha_{a,y} y)$):
+Examples (Linear 2D Ornstein–Uhlenbeck drift $\mathbf{v}_a = \left(\alpha_{a,x} x, \alpha_{a,y} y\right)$):
 
     drift_funcs = [
         lambda x, y: (0.3 * x, 0.3 * y),   # Sector 1 drift vector field
