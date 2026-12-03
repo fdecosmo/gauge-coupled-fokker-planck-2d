@@ -38,11 +38,11 @@ Run standalone 2D solver with terminal diagnostic logs:
 
 Generate static plots of initial vs. final marginals and $(x, y)$ contour lines:
 
-    python fokker_planck_coupled_plot_2D.py
+    python fokker_planck_coupled_plot.py
 
 Run interactive real-time animation of 2D time evolution:
 
-    python fokker_planck_coupled_animated_plot_2D.py
+    python fokker_planck_coupled_animated_plot.py
 
 ---
 
@@ -66,7 +66,7 @@ All physical, numerical, and initial parameters are defined inside the `run_simu
 ### c) 2D Drift Vector Fields $\mathbf{v}_a(x, y)$
 
 Arbitrary spatially dependent 2D vector functions returning $(v_{a,x}, v_{a,y})$ per sector.
-Examples (Linear 2D Ornstein–Uhlenbeck drift $\mathbf{v}_a(x, y) = (\alpha_{a,x} x,\, \alpha_{a,y} y)$):
+Examples (Examples — Linear 2D Ornstein–Uhlenbeck drift $\mathbf{v}_a(x, y) = (\alpha_{a,x} x, \alpha_{a,y} y)$):
 
     drift_funcs = [
         lambda x, y: (0.3 * x, 0.3 * y),   # Sector 1 drift vector field
